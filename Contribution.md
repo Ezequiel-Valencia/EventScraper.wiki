@@ -16,7 +16,7 @@ Prior to contributing to the codebase please read about the paradigms and DTO's 
    - Representation of each groups core information regarding their calendars. From this one object all events from this group can be derived.
 
 - Scraper Type
-   - Determines the scraper type that will be used for that group, and differentiates which scrapper grabbed an event in the database.
+   - Determines the scraper which will be used for that group, and differentiates which scrapper grabbed an event in the database.
 
 - Events To Upload From Calendar ID
    - Somewhat self explanatory. An object that contains the events retrieved from a single calendar affiliated with a group, ready to be published to the other source. Usually contained within a list because each group can have multiple calendars. 
