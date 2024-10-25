@@ -3,11 +3,14 @@ The best way to contribute would be:
 
 - Add more sources to scrape from
 - Add more platforms that can be published to
-- Review the issues, and tackle on of their problems
+- Review the issues, and tackle one of their problems
 
 Prior to contributing to the codebase please read about the paradigms and DTO's used to create a cohesive and flexible engine. 
 
 ## Internal DTO's
+
+- Group Package
+   - A list of group event kernels with some additional meta data. This allows for organizing a set of group event kernels under one title.
 
 - Group Event Kernel
    - Representation of each groups core information regarding their calendars. From this one object all events from this group can be derived.
@@ -29,8 +32,8 @@ Prior to contributing to the codebase please read about the paradigms and DTO's 
 
 ## Misc.
 
-- Group Kernel Source
-   - Group kernels are constructed from information in remote JSON files. These remote JSON files are stored in a separate repository. Please read the wiki on that repository to learn more about creating your own Group Kernel JSON file.
+- Runner Submission
+   - Group packages are retrieved from remote Runner Submission JSON files. These remote JSON files are stored in a separate repository. Please read the [wiki](https://github.com/AvocadoMoon/Events) on that repository to learn more about creating your own Runner Submission JSON file.
 
 
 
