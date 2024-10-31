@@ -1,6 +1,11 @@
 ## Purpose
 This repository exists to facilitate the flow of events from one source to another. Therefore, knowledge of community gatherings will be more accessible and not bound to any single platform.
 
+## Supported Scrapers
+- ICal
+- Google Calendar
+- Static JSON
+
 ## Docker Instructions
 1. Build the appropriate group kernels, put them within a group package file, and the create a submission file for the runner. Follow the instructions here on how to create these files. | [Wiki](https://github.com/AvocadoMoon/Events/wiki)
 2. Set RUNNER_SUBMISSION_JSON_PATH as the URL which references your submission file
